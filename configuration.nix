@@ -65,8 +65,8 @@ services.pipewire = {
 # Fonts
 
 fonts.packages = with pkgs; [
-    dejavu.fonts
-    liberation.ttf
+    dejavu_fonts
+    liberation_ttf
 ];
 
 # Terminal, GUI stuff
