@@ -47,14 +47,20 @@ environment.systemPackages = [
     pkgs.nvim # neovim
     pkgs.git # git
     # "pkgs.xterm" # x11 terminal
+    pkgs.open-vm-tools
 ];
 documentation.man.enable = true;
 documentation.nixos.enable = true;
 
 # Sound
 
-sound.enable = true;
-hardware.pulseaudio.enable = true;
+services.pulseaudio.enable = false;
+security.rtkit.enable = true;
+services.pipewire = {
+  enable = true;
+  alsa.enable = true;
+  pulse.enable = true;
+};
 
 # Fonts
 
@@ -72,7 +78,7 @@ services.xserver.enable = false; # make it just a TTD for now
 
 # VM Specific stuff
 
-services.vmwareGuest.enable = true;
+# added a package (pkgs.open-vm-tools) to packages
 
 # Nix flakes
 
