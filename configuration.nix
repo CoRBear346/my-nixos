@@ -4,7 +4,7 @@
 
 boot.loader.grub.enable = true;
 boot.loader.grub.efiSupport = true;
-boot.loader.grub.devices = "nodev"; # nodev just means there is no device just find my fat partition and install there
+boot.loader.grub.devices = [ "nodev" ]; # nodev just means there is no device just find my fat partition and install there
 
 
 
