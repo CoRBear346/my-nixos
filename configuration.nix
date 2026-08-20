@@ -1,3 +1,5 @@
+{ config, pkgs, ... }:
+
 {
 
 # Using grub as bootloader
