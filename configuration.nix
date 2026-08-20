@@ -44,8 +44,8 @@ networking.hostName = "snowflake";
 # Packages
 
 environment.systemPackages = [
-    pkgs.nvim # neovim
-    pkgs.git # git
+    pkgs.neovim
+    pkgs.git
     # "pkgs.xterm" # x11 terminal
     pkgs.open-vm-tools
 ];
